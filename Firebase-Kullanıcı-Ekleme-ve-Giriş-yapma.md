@@ -51,7 +51,7 @@
     passwordText = (EditText) findViewById(R.id.passwordText);
 ``` 
 Sonuç:
-
+``` java
 public class MainActivity extends AppCompatActivity {
 
     private FirebaseAuth mAuth;
